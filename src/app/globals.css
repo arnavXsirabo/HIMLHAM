@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #f6f2e9;
+  --ivory-soft: #faf7f0;
+  --linen: #ebe3d3;
+  --forest: #142921;
+  --forest-deep: #0e1d17;
+  --forest-muted: #214034;
+  --ink: #1c1b18;
+  --earth: #595147;
+  --stone: #8a8073;
+  --brass: #a87e40;
+  --border-hairline: #ddd4c3;
+}
+
+@theme inline {
+  --color-ivory: var(--ivory);
+  --color-ivory-soft: var(--ivory-soft);
+  --color-linen: var(--linen);
+  --color-forest: var(--forest);
+  --color-forest-deep: var(--forest-deep);
+  --color-forest-muted: var(--forest-muted);
+  --color-ink: var(--ink);
+  --color-earth: var(--earth);
+  --color-stone: var(--stone);
+  --color-brass: var(--brass);
+  --color-hairline: var(--border-hairline);
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: #142921;
+  color: #f6f2e9;
+}
+
+/* Subtle architectural editorial scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ebe3d3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8a8073;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #142921;
+}
